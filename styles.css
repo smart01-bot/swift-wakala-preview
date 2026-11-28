@@ -11,12 +11,7 @@ body[data-theme="dark"]{--app-bg:#050607;--app-surface:#151719;--app-text:#f3f4f
 @media(max-width:480px){.pitch h1{font-size:33px;line-height:1.05;letter-spacing:-1.6px;margin:12px 0}.pitch>p{font-size:12px;margin-bottom:16px}.pitch .eyebrow{font-size:9px;letter-spacing:2px}.hint-note,.footnote{display:none}.studio{gap:10px}.role-picker button{padding:10px 7px}.device-caption{margin-top:9px;margin-bottom:10px}}
 
 
-/* Portfolio auto-walkthrough mode. Any direct input takes over the demo. */
-.portfolio-preview-tour{position:fixed;z-index:9999;top:10px;right:10px;display:flex;align-items:center;gap:7px;padding:7px 10px;border:1px solid var(--app-border);border-radius:999px;background:color-mix(in srgb,var(--app-surface) 94%,transparent);color:var(--app-text);box-shadow:0 5px 20px #0002;font:700 9px/1.1 Inter,Arial,sans-serif;cursor:pointer;backdrop-filter:blur(8px)}
-.portfolio-preview-tour b,.portfolio-preview-tour small{display:block}
-.portfolio-preview-tour small{margin-top:3px;color:var(--app-secondary);font-size:8px;font-weight:500}
-.portfolio-preview-tour .tour-pulse{width:7px;height:7px;border-radius:50%;background:#21aa77;box-shadow:0 0 0 4px #21aa7720;animation:portfolioTourPulse 1.8s ease-in-out infinite}
-@keyframes portfolioTourPulse{50%{box-shadow:0 0 0 7px #21aa7708;opacity:.65}}
-@keyframes portfolioPreviewEnter{from{opacity:.55;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
-#root>.shell{animation:portfolioPreviewEnter .4s ease both}
-@media(prefers-reduced-motion:reduce){.portfolio-preview-tour .tour-pulse{animation:none}#root>.shell{animation:none}}
+/* A restrained entrance for the existing home carousel; no extra overlay UI. */
+body[data-preview="minimal"] .native-exchange-hero{animation:swiftBannerIn .42s ease both}
+@keyframes swiftBannerIn{from{opacity:.72;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){body[data-preview="minimal"] .native-exchange-hero{animation:none}}

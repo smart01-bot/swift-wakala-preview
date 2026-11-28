@@ -9,6 +9,6 @@ The interface is derived from the frontend Development branch: the true Swift wi
 Entry: index.html -> styles.css, mobile.css, experience.css, minimal.css, model.js, app.js.
 
 
-## Portfolio walkthrough mode
+## Portfolio presentation mode
 
-When embedded with `?portfolioTour=1`, the preview skips the splash screen and cycles through the agent home, request, history, main-agent overview and queue. Any visitor input stops the automatic tour and restores manual control. Reduced-motion preferences disable autoplay. All records remain fictional and local to the browser.
+When embedded with `?portfolioTour=1`, the preview opens directly on the agent home screen and gently rotates its three existing home banners. It does not automatically navigate away from Home. Any visitor input stops the banner rotation and leaves the app fully under manual control. Reduced-motion preferences disable autoplay. All records remain fictional and local to the browser.
