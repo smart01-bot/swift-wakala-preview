@@ -7,3 +7,8 @@ It opens on the Swift wing splash, goes to a role-selection screen, then the sam
 The interface is derived from the frontend Development branch: the true Swift wing SVG, silver/AMOLED theme tokens, native-style agent home banner, transfer activity, latest request, and main-agent overview. This is still a **browser recreation**, not a native Expo app or actual authenticated implementation. All records are synthetic; no wallet transfers, backends, identity verification, or live settlements occur.
 
 Entry: index.html -> styles.css, mobile.css, experience.css, minimal.css, model.js, app.js.
+
+
+## Portfolio walkthrough mode
+
+When embedded with `?portfolioTour=1`, the preview skips the splash screen and cycles through the agent home, request, history, main-agent overview and queue. Any visitor input stops the automatic tour and restores manual control. Reduced-motion preferences disable autoplay. All records remain fictional and local to the browser.
