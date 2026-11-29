@@ -348,3 +348,12 @@ body[data-preview="minimal"] .native-app .toast{position:absolute;z-index:12;lef
 @media(prefers-reduced-motion:reduce){
   .native-app *{scroll-behavior:auto!important;animation:none!important;transition:none!important}
 }
+
+/* The source account selector uses one integrated chevron and a floating route marker. */
+.native-endpoint summary::after{display:none!important;content:none!important}
+.native-route-arrow{position:relative;height:1px;margin:0 16px;border-top:1px solid var(--app-border);text-align:left}
+.native-route-arrow::after{
+  position:absolute;top:-12px;left:12px;width:24px;height:24px;display:grid;place-items:center;
+  border:1px solid var(--app-glass-border);border-radius:50%;background:var(--app-surface);
+  color:var(--app-secondary);content:"↓";font:400 14px/1 Inter,ui-sans-serif,sans-serif;
+}
